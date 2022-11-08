@@ -8,4 +8,4 @@ Welcome to the lose-your-head-content-first wiki!
 * 📄 [Debriefing](https://github.com/EmonaSantiago/lose-your-head-content-first/wiki/%F0%9F%93%84-Debriefing)
 * ✍️ [Hi-Fi Schetsen](https://github.com/EmonaSantiago/lose-your-head-content-first/wiki/%E2%9C%8D%EF%B8%8F-Hi-Fi-Schetsen)
 
-<img width="1184" alt="Schermafbeelding 2022-11-08 om 16 42 50" src="https://user-images.githubusercontent.com/90447045/200610092-d082cc84-1a6a-4580-9251-d1a773ecc875.png">
+<img width="500" alt="Schermafbeelding 2022-11-08 om 16 42 50" src="https://user-images.githubusercontent.com/90447045/200610411-db026c62-8a9f-4ed3-9e95-3a59141eb9ee.JPG">
